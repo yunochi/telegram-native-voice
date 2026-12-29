@@ -1,0 +1,6 @@
+name: telegram-native-voice
+author: Yuno & Mizuki Akiyama (AI)
+manifest_version: 1
+version: 0.2.0
+description: Route authorized Telegram voice notes as audio attachments regardless of model capability.
+provides_hooks: [pre_gateway_dispatch]
